@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Fix for voxpupuli.openvox-vscode on Arch Linux:
+if [ -n "$GEM_PATH" ]; then
+  export GEM_PATH="$GEM_PATH:/usr/lib/ruby/gems/3.4.0"
+else
+  export GEM_PATH="/usr/lib/ruby/gems/3.4.0"
+fi
+
+exec /usr/bin/ruby "$@"
